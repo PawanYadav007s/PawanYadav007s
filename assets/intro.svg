@@ -1,56 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="228" viewBox="0 0 960 228" role="img" aria-labelledby="title desc">
-  <title id="title">Hi, I'm Pawan Yadav</title>
-  <desc id="desc">Python developer working in industrial automation. A signal travels through a rotating gear.</desc>
-  <defs>
-    <linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#091420"/><stop offset="1" stop-color="#102d3c"/></linearGradient>
-    <linearGradient id="steel" x2=".7" y2="1"><stop stop-color="#90fce8"/><stop offset="1" stop-color="#27a9cb"/></linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#519cb1" stroke-opacity=".16" fill="none"/></pattern>
-    <clipPath id="type"><rect class="reveal" width="540" height="42" x="48" y="148"/></clipPath>
-    <path id="trace" d="M555 114h54v-23h28v46h27v-23h144v-22h29v45h27v-23h96"/>
-  </defs>
-  <style>
-    .rotor {animation:turn 24s linear infinite}
-    .pulse {animation:signal 4s linear infinite}
-    .reveal {animation:write 2.1s steps(40,end) both}
-    @keyframes turn {to{transform:rotate(360deg)}}
-    @keyframes signal {to{stroke-dashoffset:-550}}
-    @keyframes write {from{width:0}to{width:540px}}
-    @media (prefers-reduced-motion:reduce){.rotor,.pulse,.reveal{animation:none}}
-  </style>
-  <rect width="960" height="228" rx="18" fill="url(#bg)"/>
-  <rect x="528" width="432" height="228" rx="18" fill="url(#grid)"/>
-  <g font-family="Consolas, monospace" font-size="22">
-    <text x="48" y="62" fill="#7bedcf">Hi, I'm</text>
-    <text x="45" y="132" font-family="Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2" fill="#f4f9ff">Pawan Yadav</text>
-    <text x="48" y="177" fill="#bfdef2" clip-path="url(#type)">Python Developer · Industrial Automation</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="282" viewBox="0 0 960 282" role="img" aria-labelledby="title description">
+<title id="title">Pawan Yadav | Python developer</title>
+<desc id="description">An automated press processes a part on a conveyor and signals a completed cycle.</desc>
+<defs>
+  <linearGradient id="night" x2="1" y2=".3"><stop stop-color="#090f22"/><stop offset=".63" stop-color="#152242"/><stop offset="1" stop-color="#0c2335"/></linearGradient>
+  <linearGradient id="wave"><stop stop-color="#9282ff"/><stop offset=".6" stop-color="#33c1f6"/><stop offset="1" stop-color="#57f6c3"/></linearGradient>
+  <linearGradient id="steel"><stop stop-color="#566f98"/><stop offset=".22" stop-color="#d6ebff"/><stop offset=".6" stop-color="#7199c5"/><stop offset="1" stop-color="#345780"/></linearGradient>
+  <linearGradient id="blue" x2=".4" y2="1"><stop stop-color="#549dee"/><stop offset="1" stop-color="#23437f"/></linearGradient>
+  <linearGradient id="mint" x2="0" y2="1"><stop stop-color="#9bffe1"/><stop offset="1" stop-color="#12bdac"/></linearGradient>
+  <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#608caf" opacity=".4"/></pattern>
+  <pattern id="belt" width="24" height="20" patternUnits="userSpaceOnUse"><circle cx="12" cy="10" r="8" fill="#45608c"/><circle cx="12" cy="10" r="4" fill="#172948"/></pattern>
+  <pattern id="caution" width="16" height="8" patternUnits="userSpaceOnUse"><path d="M0 0h8l-5 8h-8m21-8h8l-5 8h-8" fill="#ffbe60"/></pattern>
+  <clipPath id="frame"><rect width="960" height="282" rx="20"/></clipPath>
+  <clipPath id="beltClip"><rect x="565" y="140" width="358" height="72" rx="6"/></clipPath>
+  <g id="part"><rect x="-45" y="188" width="90" height="8" rx="2" fill="#7397cc"/><rect x="-33" y="173" width="66" height="15" rx="3" fill="#cc612f"/><rect x="-33" y="173" width="66" height="10" rx="2" fill="#ffb451"/><path d="M-23 173v10M23 173v10" stroke="#e78a43" stroke-width="4"/><rect x="-22" y="168" width="44" height="5" rx="2" fill="#ffe1a7"/></g>
+  <g id="column"><rect x="-12" y="76" width="24" height="175" rx="3" fill="#1d3966"/><rect x="-8" y="82" width="12" height="162" fill="url(#steel)"/><rect x="-15" y="95" width="30" height="20" rx="3" fill="url(#blue)"/><rect x="-15" y="220" width="30" height="22" rx="3" fill="url(#blue)"/></g>
+</defs>
+<style>
+  .travel {animation:travel 6s infinite}
+  .tool {animation:tool 6s infinite}
+  .pass {animation:pass 6s infinite}
+  .flow {animation:flow 8s ease-in-out infinite alternate}
+  .trace {animation:trace 6s linear infinite}
+  @keyframes travel {0%{transform:translateX(-240px)} 25%,78%{transform:translateX(0)} 100%{transform:translateX(240px)}}
+  @keyframes tool {0%,28%,60%,100%{transform:translateY(0)} 40%,48%{transform:translateY(34px)}}
+  @keyframes pass {0%,52%,94%,100%{opacity:0} 58%,86%{opacity:1}}
+  @keyframes flow {from{transform:translate(-85px,6px)}to{transform:translate(0,-4px)}}
+  @keyframes trace {0%,48%{stroke-dashoffset:160} 61%,90%{stroke-dashoffset:0} 100%{stroke-dashoffset:-160}}
+  .travel,.tool,.trace,.pass {animation-delay:-1.65s}
+  @media (prefers-reduced-motion:reduce){.travel,.tool,.pass,.flow,.trace{animation:none}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="960" height="282" fill="url(#night)"/>
+<rect x="516" width="444" height="282" fill="url(#dots)"/>
+<g class="flow" fill="none" stroke="url(#wave)">
+  <path d="M-8 202 C250 358 373 171 585 247 S900 313 1090 113" opacity="0.12"/>
+  <path d="M-8 208 C250 354 373 177 585 249 S900 308 1090 119" opacity="0.14"/>
+  <path d="M-8 214 C250 350 373 183 585 251 S900 303 1090 125" opacity="0.16"/>
+  <path d="M-8 220 C250 346 373 189 585 253 S900 298 1090 131" opacity="0.18"/>
+  <path d="M-8 226 C250 342 373 195 585 255 S900 293 1090 137" opacity="0.20"/>
+  <path d="M-8 232 C250 338 373 201 585 257 S900 288 1090 143" opacity="0.21"/>
+  <path d="M-8 238 C250 334 373 207 585 259 S900 283 1090 149" opacity="0.23"/>
+  <path d="M-8 244 C250 330 373 213 585 261 S900 278 1090 155" opacity="0.25"/>
+  <path d="M-8 250 C250 326 373 219 585 263 S900 273 1090 161" opacity="0.27"/>
+  <path d="M-8 256 C250 322 373 225 585 265 S900 268 1090 167" opacity="0.29"/>
+  <path d="M-8 262 C250 318 373 231 585 267 S900 263 1090 173" opacity="0.31"/>
+  <path d="M-8 268 C250 314 373 237 585 269 S900 258 1090 179" opacity="0.33"/>
+  <path d="M-8 274 C250 310 373 243 585 271 S900 253 1090 185" opacity="0.35"/>
+  <path d="M-8 280 C250 306 373 249 585 273 S900 248 1090 191" opacity="0.37"/>
+  <path d="M-8 286 C250 302 373 255 585 275 S900 243 1090 197" opacity="0.39"/>
+</g>
+<g font-family="Arial, sans-serif">
+  <path d="M63 52l-10 9 10 9m22-18 10 9-10 9m-6-23-10 28" fill="none" stroke="#62edce" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="112" y="68" fill="#a3f7e3" font-size="20" font-weight="700" letter-spacing="3">PYTHON DEVELOPER</text>
+  <text x="46" y="148" fill="#f6faff" font-size="77" font-weight="700" letter-spacing="-3">Pawan Yadav<tspan fill="#51ecc3">.</tspan></text>
+  <text x="51" y="196" font-size="29" fill="#c3d9ff">Industrial automation software</text>
+</g>
+<!-- Press frame and moving ram -->
+<g transform="translate(722 0)">
+  <ellipse cy="255" rx="165" ry="10" fill="#061223" opacity=".65"/>
+  <rect x="-99" y="239" width="198" height="15" rx="4" fill="#233965"/>
+  <rect x="-99" y="238" width="198" height="4" rx="2" fill="#7696c8"/>
+  <use href="#column" x="-75"/><use href="#column" x="75"/>
+  <rect class="tool" x="-15" y="59" width="30" height="61" fill="url(#steel)"/>
+  <g class="tool">
+    <rect x="-49" y="112" width="98" height="15" rx="4" fill="url(#blue)"/>
+    <path d="M-46 116h92v8h-92z" fill="url(#caution)"/>
+    <rect x="-27" y="127" width="54" height="7" rx="2" fill="#c8deef"/>
   </g>
-  <g fill="none" stroke-width="2.5" stroke-linejoin="round">
-    <use href="#trace" stroke="#336779"/>
-    <use href="#trace" class="pulse" stroke="#7cf5cf" stroke-dasharray="50 500" stroke-linecap="round"/>
-  </g>
-  <g transform="translate(746 114)" fill="none">
-    <circle r="89" stroke="#4d8ba2" stroke-width="5" stroke-dasharray="1.5 7.238"/>
-    <circle r="77" stroke="#407185"/>
-    <path d="M0-94v12M0 94V82M-94 0h12M94 0H82" stroke="#a1dcf9" stroke-width="3"/>
-    <g class="rotor">
-      <g fill="#63e3d4">
-        <rect x="-7" y="-61" width="14" height="20" rx="2" transform="rotate(0)"/>
-        <rect x="-7" y="-61" width="14" height="20" rx="2" transform="rotate(30)"/>
-        <rect x="-7" y="-61" width="14" height="20" rx="2" transform="rotate(60)"/>
-        <rect x="-7" y="-61" width="14" height="20" rx="2" transform="rotate(90)"/>
-        <rect x="-7" y="-61" width="14" height="20" rx="2" transform="rotate(120)"/>
-        <rect x="-7" y="-61" width="14" height="20" rx="2" transform="rotate(150)"/>
-        <rect x="-7" y="-61" width="14" height="20" rx="2" transform="rotate(180)"/>
-        <rect x="-7" y="-61" width="14" height="20" rx="2" transform="rotate(210)"/>
-        <rect x="-7" y="-61" width="14" height="20" rx="2" transform="rotate(240)"/>
-        <rect x="-7" y="-61" width="14" height="20" rx="2" transform="rotate(270)"/>
-        <rect x="-7" y="-61" width="14" height="20" rx="2" transform="rotate(300)"/>
-        <rect x="-7" y="-61" width="14" height="20" rx="2" transform="rotate(330)"/>
-      </g>
-      <circle r="41" stroke="url(#steel)" stroke-width="19"/>
-      <circle r="26" stroke="#448ba0" stroke-width="2"/>
-      <circle r="20" stroke="#89e8f0" stroke-width="4" stroke-dasharray="12 8.944"/>
-    </g>
-    <circle r="8" fill="#ffba68"/>
-  </g>
+  <rect x="-29" y="28" width="58" height="76" rx="7" fill="url(#steel)"/>
+  <rect x="-33" y="25" width="66" height="9" rx="3" fill="#82b7e6"/>
+  <rect x="-33" y="96" width="66" height="10" rx="3" fill="#355389"/>
+  <rect x="-101" y="51" width="202" height="40" rx="7" fill="url(#blue)" stroke="#8cc6fb"/>
+  <g fill="#152c52" stroke="#7fabe3" stroke-width="2"><circle cx="-86" cy="71" r="5"/><circle cx="86" cy="71" r="5"/></g>
+  <rect x="-43" y="60" width="86" height="22" rx="5" fill="#102948"/>
+  <path d="M-31 71h14l5-6 6 12 6-12 5 6h26" fill="none" stroke="#6fe9ee" stroke-width="2.5"/>
+</g>
+<!-- Status signal -->
+<path d="M823 71h45v32" stroke="#425f83" stroke-width="3" fill="none"/>
+<path class="trace" d="M823 71h45v32" stroke="#5bffce" stroke-width="3" stroke-dasharray="160" fill="none"/>
+<rect x="836" y="102" width="64" height="60" rx="10" fill="#0a172b" stroke="#6082ad" stroke-width="2"/>
+<path d="M854 132h28" stroke="#89a5c7" stroke-width="4"/>
+<g class="pass"><circle cx="868" cy="132" r="20" fill="url(#mint)"/><path d="M858 132l7 7 13-15" fill="none" stroke="#0e3540" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g clip-path="url(#beltClip)"><g transform="translate(722 0)"><g class="travel"><use href="#part"/><rect class="pass" x="-42" y="190" width="84" height="4" rx="2" fill="#42ffd2"/></g></g></g>
+<rect x="565" y="196" width="358" height="27" rx="13" fill="#0a162d" stroke="#628abd" stroke-width="2"/>
+<rect x="576" y="200" width="336" height="20" fill="url(#belt)"/>
+<rect x="571" y="195" width="346" height="4" rx="2" fill="#a3c8ef"/>
+</g>
 </svg>

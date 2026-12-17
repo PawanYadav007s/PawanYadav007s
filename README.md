@@ -14,33 +14,12 @@ I also build web applications for purchasing, inventory, manufacturing, and engi
 
 ## Languages and tools
 
-**Programming and scripting**
-
-![Python](https://img.shields.io/badge/Python-265E93?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-592C91?style=flat-square&logo=dotnet&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-224F74?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-2A68AB?style=flat-square&logo=typescript&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-006D9E?style=flat-square&logo=dart&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-295740?style=flat-square&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-275C9B?style=flat-square)
-
-**Web development**
-
-![HTML](https://img.shields.io/badge/HTML-BD3818?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-6434A6?style=flat-square&logo=css&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-00776E?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-343942?style=flat-square&logo=flask&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-6936C4?style=flat-square&logo=bootstrap&logoColor=white)
-
-**Desktop, automation and infrastructure**
-
-![PyQt6](https://img.shields.io/badge/PyQt6-237646?style=flat-square&logo=qt&logoColor=white)
-![Siemens S7](https://img.shields.io/badge/Siemens%20S7-007276?style=flat-square&logo=siemens&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-315E85?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1258AD?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-BF3D24?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-2F3A48?style=flat-square&logo=linux&logoColor=white)
+<p align="center">
+  <img src="assets/skills-1.svg" width="378" alt="Python, C#, SQL, JavaScript, TypeScript">
+  <img src="assets/skills-2.svg" width="378" alt="Dart, Bash, PowerShell, HTML, CSS">
+  <img src="assets/skills-3.svg" width="378" alt="PyQt6, Siemens S7, FastAPI, Flask, PostgreSQL">
+  <img src="assets/skills-4.svg" width="378" alt="Bootstrap, Docker, Git, Linux, GitHub">
+</p>
 
 ## Featured code · Rework counter
 
@@ -68,9 +47,10 @@ These four case studies share system designs and workflows. Production code and 
 <details>
 <summary><strong>More technical skills</strong></summary>
 
+- **Languages and scripting** — Python, C#, SQL, JavaScript, TypeScript, Dart, Bash, PowerShell
 - **Industrial software** — Siemens S7, python-snap7, PyQt6, background workers, Windows deployment
 - **Backend and data** — Python, FastAPI, Flask, REST APIs, PostgreSQL, SQLAlchemy, Alembic
-- **Interfaces and reporting** — JavaScript, Bootstrap, WebSockets, OpenPyXL, ReportLab
+- **Interfaces and reporting** — HTML, CSS, JavaScript, Bootstrap, WebSockets, OpenPyXL, ReportLab
 - **Development and operations** — Git, GitHub, Docker, Linux, PowerShell, LAN troubleshooting
 
 </details>
