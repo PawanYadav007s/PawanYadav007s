@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/PawanYadav007s/PawanYadav007s/main/assets/intro.svg?v=0c83da66" width="100%" alt="Hi, I’m Pawan Yadav — Python Developer · Industrial Automation Software">
+<img src="https://raw.githubusercontent.com/PawanYadav007s/PawanYadav007s/b53f32e17e343463ea7fbb64394ee52465b1f1ae/assets/intro.svg" width="100%" alt="Hi, I’m Pawan Yadav — Python Developer · Industrial Automation Software">
 
 IT Development Engineer at Rasco Industries · Pune, India
 
