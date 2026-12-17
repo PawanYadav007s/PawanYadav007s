@@ -4,13 +4,26 @@
 
 IT Development Engineer at Rasco Industries · Pune, India
 
-[View Python code](https://github.com/PawanYadav007s/rework_count_app/tree/main/src) &nbsp; · &nbsp; [Portfolio repository](https://github.com/PawanYadav007s/Portfolio_2025) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/pawan-yadav-42a16020a) &nbsp; · &nbsp; [Email](mailto:pawanyadav211191@gmail.com)
+[Featured projects](https://github.com/PawanYadav007s/PawanYadav007s#featured-projects) &nbsp; · &nbsp; [Portfolio repository](https://github.com/PawanYadav007s/Portfolio_2025) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/pawan-yadav-42a16020a) &nbsp; · &nbsp; [Email](mailto:pawanyadav211191@gmail.com)
 
 </div>
 
 I build Python applications that connect factory equipment to the people who operate it. My software reads Siemens PLC signals, checks measurements against process limits, and stores results so quality teams can look up a part by serial number.
 
 I also build web applications for purchasing, inventory, manufacturing, and engineering teams using Flask, FastAPI, and PostgreSQL.
+
+## Featured projects
+
+| Case study | What I built |
+| --- | --- |
+| [Enterprise ERP](https://github.com/PawanYadav007s/PawanYadav007s/blob/main/projects/erp.md) | A Flask application that checks material needs against stock and shows buyers exactly what to order before production. |
+| [Dot pin marking](https://github.com/PawanYadav007s/PawanYadav007s/blob/main/projects/marking.md) | A PyQt6 application that sends serial numbers to a marking station and tracks aborted attempts and reprints for each part. |
+| [Rear axle assembly](https://github.com/PawanYadav007s/PawanYadav007s/blob/main/projects/axle.md) | A live view of Siemens PLC readings that pinpoints failed bolt checks and keeps each assembly’s history searchable by serial number. |
+| [Seal press inspection](https://github.com/PawanYadav007s/PawanYadav007s/blob/main/projects/press.md) | An inspection tool that records force and probe readings at the end of each press cycle and generates quality reports. |
+| [Drive head vision system](https://github.com/PawanYadav007s/PawanYadav007s/blob/main/projects/vision.md) | A PySide6 application that matches forward and reverse camera images to each part and flags incomplete pairs. |
+| [Design records](https://github.com/PawanYadav007s/PawanYadav007s/blob/main/projects/design.md) | A Flask register that links purchase orders to design releases so engineers can find pending work and export it to Excel. |
+
+Each case study includes an architecture diagram and a recreated screen with fictional data. Production code and customer records stay private.
 
 ## Languages and tools
 
@@ -20,29 +33,6 @@ I also build web applications for purchasing, inventory, manufacturing, and engi
   <img src="assets/skills-3.svg" width="378" alt="PyQt6, Siemens S7, FastAPI, Flask, PostgreSQL">
   <img src="assets/skills-4.svg" width="378" alt="Bootstrap, Docker, Git, Linux, GitHub">
 </p>
-
-## Featured code · Rework counter
-
-When a machine reports a new rework count, how does it know the application has saved the record?
-
-In my **Python and PyQt6** application, separate workers handle PLC communication and database writes. The database worker signals when a save completes. The application then tells the PLC worker to acknowledge the count. Operators can see the count, connection status, and recent events on the dashboard.
-
-| Follow the signal | What to look for |
-| --- | --- |
-| [PLC worker](https://github.com/PawanYadav007s/rework_count_app/blob/main/src/workers/plc_worker.py) | Polling, heartbeat checks, reconnection, and acknowledgement |
-| [Database worker](https://github.com/PawanYadav007s/rework_count_app/blob/main/src/workers/db_worker.py) | Queued writes and save results |
-| [Main window](https://github.com/PawanYadav007s/rework_count_app/blob/main/src/views/main_window.py) | How Qt signals connect a completed save to the PLC acknowledgement |
-
-## Selected projects
-
-| Case study | What I built |
-| --- | --- |
-| [Seal press inspection](https://github.com/PawanYadav007s/seal-press-showcase) | A PyQt6 application that checks press force and probe readings, shows operators which cycles fail, and produces Excel and PDF reports. |
-| [Rear axle assembly](https://github.com/PawanYadav007s/army-rear-axle-assembly-showcase) | A dashboard that reads Siemens S7-1200 data, flags failed bolt checks, and ties each assembly record to a serial number. |
-| [RASCO DesignPulse](https://github.com/PawanYadav007s/rasco-monitoring-tool-showcase) | A C# Windows agent and FastAPI service that show workstation status and daily application usage without collecting screenshots or keystrokes. |
-| [Enterprise ERP](https://github.com/PawanYadav007s/erp-system-demo) | A Flask and PostgreSQL application that connects sales orders, material availability, purchasing, and production through role-based approvals. |
-
-These four case studies share system designs and workflows. Production code and customer records stay private.
 
 <details>
 <summary><strong>More technical skills</strong></summary>
@@ -54,6 +44,8 @@ These four case studies share system designs and workflows. Production code and 
 - **Development and operations** — Git, GitHub, Docker, Linux, PowerShell, LAN troubleshooting
 
 </details>
+
+[Rework Counter source code](https://github.com/PawanYadav007s/rework_count_app/tree/main/src) · [DesignPulse overview](https://github.com/PawanYadav007s/rasco-monitoring-tool-showcase)
 
 ## Experience and education
 
