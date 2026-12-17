@@ -1,8 +1,6 @@
 <div align="center">
 
-# Pawan Yadav
-
-**Python Developer · Industrial Automation Software**
+<img src="assets/intro.svg" width="100%" alt="Hi, I’m Pawan Yadav — Python Developer · Industrial Automation Software">
 
 IT Development Engineer at Rasco Industries · Pune, India
 
@@ -13,6 +11,20 @@ IT Development Engineer at Rasco Industries · Pune, India
 I build Python applications that connect factory equipment to the people who operate it. My software reads Siemens PLC signals, checks measurements against process limits, and stores results so quality teams can look up a part by serial number.
 
 I also build web applications for purchasing, inventory, manufacturing, and engineering teams using Flask, FastAPI, and PostgreSQL.
+
+## Tools I use
+
+![Python](https://img.shields.io/badge/Python-265E93?style=flat-square&logo=python&logoColor=white)
+![PyQt6](https://img.shields.io/badge/PyQt6-237646?style=flat-square&logo=qt&logoColor=white)
+![Siemens S7](https://img.shields.io/badge/Siemens%20S7-007276?style=flat-square&logo=siemens&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-00776E?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-343942?style=flat-square&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-315E85?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-6936C4?style=flat-square&logo=bootstrap&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1258AD?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-BF3D24?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-2F3A48?style=flat-square&logo=linux&logoColor=white)
 
 ## Featured code · Rework counter
 
@@ -37,12 +49,15 @@ In my **Python and PyQt6** application, separate workers handle PLC communicatio
 
 These four case studies share system designs and workflows. Production code and customer records stay private.
 
-## Technical skills
+<details>
+<summary><strong>More technical skills</strong></summary>
 
 - **Industrial software** — Siemens S7, python-snap7, PyQt6, background workers, Windows deployment
 - **Backend and data** — Python, FastAPI, Flask, REST APIs, PostgreSQL, SQLAlchemy, Alembic
 - **Interfaces and reporting** — JavaScript, Bootstrap, WebSockets, OpenPyXL, ReportLab
 - **Development and operations** — Git, GitHub, Docker, Linux, PowerShell, LAN troubleshooting
+
+</details>
 
 ## Experience and education
 
@@ -57,6 +72,12 @@ April 2024 – January 2025 · Remote
 I built Python web applications and database workflows and contributed to AI model training and validation on Outlier.
 
 **B.E. in Computer Engineering** · Savitribai Phule Pune University · 2022 · CGPA 8.59/10
+
+## GitHub contributions
+
+[![Pawan Yadav’s GitHub contributions, current streak and longest streak](https://streak-stats.demolab.com/?user=PawanYadav007s&theme=github-dark-blue&hide_border=true&background=0D1C2B&ring=63E3D4&fire=FFBA68&currStreakLabel=63E3D4)](https://github.com/PawanYadav007s#js-contribution-activity)
+
+[Issues](https://github.com/search?q=author%3APawanYadav007s+is%3Aissue&type=issues) · [Pull requests](https://github.com/search?q=author%3APawanYadav007s+is%3Apr&type=pullrequests) · [Code reviews](https://github.com/search?q=reviewed-by%3APawanYadav007s+is%3Apr+-author%3APawanYadav007s&type=pullrequests)
 
 ---
 
