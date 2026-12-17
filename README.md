@@ -1,68 +1,46 @@
-# Hi, I'm Pawan Yadav 👋
+# Pawan Yadav
+### Software Engineer · Python · Enterprise Applications · Industrial Integration
 
-### Software Engineer | Python & Enterprise Applications | AI-Assisted Development
+I build web and Windows desktop applications that connect business workflows, databases, and shop-floor systems. My work includes ERP software, PLC-connected production applications, traceability, reporting, and workstation monitoring.
 
-I build reliable software for enterprise operations, industrial automation, data-driven workflows, and productivity. My work spans web applications, desktop systems, APIs, databases, deployment, networking, and industrial integrations.
+[Project portfolio](https://github.com/PawanYadav007s/Portfolio_2025) · [LinkedIn](https://www.linkedin.com/in/pawan-yadav-42a16020a)
 
-I enjoy translating real operational requirements into maintainable applications—from ERP workflows and inventory control to PLC-connected monitoring systems. I also use modern AI tools responsibly for research, architecture, coding, debugging, testing, documentation, and workflow improvement.
+## Selected engineering work
 
-## Technical skills
+| Project | Problem and contribution | Technologies | Evidence |
+| --- | --- | --- | --- |
+| **Enterprise ERP** | Developed connected sales, purchasing, inventory, manufacturing, HR, and finance workflows with permissions and reporting. | Python, Flask, PostgreSQL, SQLAlchemy | [Public case study](https://github.com/PawanYadav007s/erp-system-demo) |
+| **RASCO DesignPulse** | Worked across a Windows agent, API, data model, and live dashboard for workstation health and bounded application-activity reporting. | C#/.NET, FastAPI, PostgreSQL, WebSockets | [Public case study](https://github.com/PawanYadav007s/rasco-monitoring-tool-showcase) |
+| **Seal Press Application** | Developed PLC integration, cycle validation, operator feedback, historical search, and quality reports. | Python, PyQt6, Siemens S7, PostgreSQL | [Public case study](https://github.com/PawanYadav007s/seal-press-showcase) |
+| **Rear Axle Assembly Dashboard** | Worked on real-time process monitoring, parameter validation, serial-number traceability, diagnostics, and reporting. | Python, PyQt6, python-snap7, PostgreSQL | [Public case study](https://github.com/PawanYadav007s/army-rear-axle-assembly-showcase) |
 
-### Languages and application development
+These case studies explain architecture, workflows, and my contribution. They are documentation showcases; production source code, client configuration, and operational records remain private. Example records are fictional.
 
-- **Languages:** Python, SQL, JavaScript, HTML5, CSS3, Bash, PowerShell
-- **Backend:** FastAPI, Flask, REST APIs, Jinja2, authentication and RBAC
-- **Desktop:** PyQt6, PySide, event-driven UI development, multithreading
-- **Frontend:** Responsive interfaces, Bootstrap, dashboards, browser-based workflows
+## Technical toolkit
 
-### Data, infrastructure, and integration
+| Area | Technologies |
+| --- | --- |
+| Backend and APIs | Python, Flask, FastAPI, REST, authentication, role-based access |
+| Desktop and integration | PyQt6, background workers, Siemens S7, python-snap7 |
+| Data and reporting | SQL, PostgreSQL, SQLAlchemy, Alembic, Excel and PDF generation |
+| Web interfaces | JavaScript, HTML, CSS, Bootstrap, dashboards |
+| Delivery and support | Git, GitHub, Windows, Linux, Docker, LAN deployment, diagnostics |
 
-- **Databases:** PostgreSQL, MySQL, SQLAlchemy, Alembic, schema design, migrations, query optimization
-- **Systems:** Linux, Windows, Git, GitHub, Docker, CI/CD, AWS EC2, production support
-- **Networking:** LAN deployments, client-server applications, connectivity troubleshooting, service configuration
-- **Industrial:** Siemens PLC integration, S7 communication, data acquisition, operational logging, reporting
+## Collaborative work
 
-### AI and machine learning
+- [Material Tracker](https://github.com/surajk003/Material_Tracker_APP): contributed to material tracking and operational web workflows.
+- [RASCO Connect](https://github.com/surajk003/RASCO_CONNECT): contributed to an internal company web platform and integrations.
 
-- Machine-learning fundamentals, data preparation, model evaluation, and Python ML workflows
-- Prompt engineering, structured prompting, context design, and output verification
-- AI-assisted engineering with **OpenAI Codex, ChatGPT, Claude**, and related developer tools
-- Applying AI to code review, debugging, test design, documentation, research, and automation
-- Responsible use of AI with human verification, security awareness, and engineering judgment
+## How I work
 
-## Production and company projects
+I turn operational requirements into application workflows, integrate devices and databases, and support deployment and troubleshooting. I use AI development tools for research, implementation, and debugging, with human review and verification.
 
-My strongest work is focused on production software, industrial systems, manufacturing traceability, and internal business applications. Some company repositories remain private because they contain operational or proprietary code.
-
-| Project | Role and business value | Engineering focus |
-| --- | --- | --- |
-| **Enterprise ERP System** · [public case study](https://github.com/PawanYadav007s/erp-system-demo) | Designed and developed an integrated platform for sales, purchasing, inventory, manufacturing, HR, finance, reporting, approvals, and audit workflows | Python, Flask, PostgreSQL, SQLAlchemy, Alembic, Bootstrap, Docker |
-| **RASCO Monitoring Tool** · [public case study](https://github.com/PawanYadav007s/rasco-monitoring-tool-showcase) | Built an industrial monitoring solution for equipment visibility, operational data capture, diagnostics, and reliable shop-floor use | C#/.NET agent, FastAPI, PostgreSQL, WebSockets, networking |
-| **Seal Press Application** · [public case study](https://github.com/PawanYadav007s/seal-press-showcase) | Developed production software supporting seal-press operations, process control, data recording, and operator workflows | Python, PyQt6, PLC integration, PostgreSQL |
-| **Army Rear Axle Assembly** · [public case study](https://github.com/PawanYadav007s/army-rear-axle-assembly-showcase) | Developed a manufacturing application for rear-axle assembly workflows, production traceability, validation, and reporting | Python, PyQt6, Siemens S7, PostgreSQL, reporting |
-| **Material Tracker Web App** · [collaborative project](https://github.com/surajk003/Material_Tracker_APP) | Contributed to a web application for tracking materials and improving visibility across operational workflows | Web development, backend integration, databases, collaborative Git workflow |
-| **RASCO Connect Web App** · [collaborative project](https://github.com/surajk003/RASCO_CONNECT) | Contributed to an internal web platform connecting company information and operational workflows | Web application development, API integration, frontend, team collaboration |
-
-## Engineering strengths
-
-- Translating business and shop-floor needs into dependable software
-- Designing workflows across purchasing, inventory, manufacturing, sales, and finance
-- Building role-based, auditable applications with reporting and document generation
-- Diagnosing application, database, deployment, and networking issues
-- Owning systems across development, deployment, maintenance, and production stability
-- Learning new technologies quickly and using AI tools with disciplined verification
+For changes in this repository, I follow an [issue → branch → pull request → verification](CONTRIBUTING.md) workflow.
 
 ## Current focus
 
-- Scalable Python backend and API development
-- Enterprise and industrial application engineering
-- Applied machine learning and intelligent automation
-- AI-assisted software development and prompt engineering
-- Linux, networking, DevOps, automated testing, and production readiness
+Python backend development, enterprise applications, industrial software integration, and reliable automated testing.
 
-## Connect
+## Contact
 
-- GitHub: [@PawanYadav007s](https://github.com/PawanYadav007s)
-- LinkedIn: [Pawan Yadav](https://www.linkedin.com/in/pawan-yadav-42a16020a)
-
-> Strong engineering combines domain knowledge, dependable implementation, continuous learning, and the judgment to use modern tools well.
+Find me on [LinkedIn](https://www.linkedin.com/in/pawan-yadav-42a16020a) or explore my [GitHub repositories](https://github.com/PawanYadav007s?tab=repositories).
